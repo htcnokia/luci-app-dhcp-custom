@@ -1,0 +1,47 @@
+msgid "DHCP Segments"
+msgstr "DHCP 分段"
+
+msgid "Define DHCP segments by device type and matching rules."
+msgstr "按设备类型和匹配规则定义 DHCP 分段。"
+
+msgid "Segments"
+msgstr "分段规则"
+
+msgid "Enable"
+msgstr "启用"
+
+msgid "Segment Type"
+msgstr "设备类型"
+
+msgid "Match by"
+msgstr "匹配方式"
+
+msgid "Match Value"
+msgstr "匹配值"
+
+msgid "Start IP"
+msgstr "起始 IP"
+
+msgid "End IP"
+msgstr "结束 IP"
+
+msgid "Generate DHCP Conf"
+msgstr "生成 DHCP 配置"
+
+msgid "Upgrade dnsmasq-full (safe)"
+msgstr "升级 dnsmasq-full（安全）"
+
+msgid "Apple"
+msgstr "苹果设备"
+
+msgid "Android"
+msgstr "安卓设备"
+
+msgid "IoT"
+msgstr "物联网设备"
+
+msgid "Camera"
+msgstr "摄像头设备"
+
+msgid "Custom"
+msgstr "自定义"
