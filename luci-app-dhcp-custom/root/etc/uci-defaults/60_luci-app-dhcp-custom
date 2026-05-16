@@ -1,0 +1,3 @@
+#!/bin/sh
+[ -f /etc/config/dhcp_custom ] || cp /etc/config/dhcp_custom.default /etc/config/dhcp_custom
+exit 0

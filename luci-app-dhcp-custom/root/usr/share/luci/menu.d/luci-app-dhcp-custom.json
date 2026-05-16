@@ -1,0 +1,13 @@
+{
+	"admin/services/dhcpcustom": {
+		"title": "DHCP Segments",
+		"order": 60,
+		"action": {
+			"type": "view",
+			"path": "dhcpcustom/dhcpcustom"
+		},
+		"depends": {
+			"acl": [ "luci-app-dhcp-custom" ]
+		}
+	}
+}
