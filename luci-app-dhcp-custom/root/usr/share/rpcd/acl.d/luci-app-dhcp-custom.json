@@ -1,0 +1,23 @@
+{
+	"luci-app-dhcp-custom": {
+		"description": "Grant access for luci-app-dhcp-custom",
+		"read": {
+			"ubus": {
+				"session": [ "access", "login" ],
+				"file": [ "exec", "stat" ]
+			},
+			"uci": [ "dhcp_custom", "dhcp" ],
+			"file": {
+				"/usr/lib/dhcp-custom/custom-dhcp-gen.sh": [ "exec" ],
+				"/usr/lib/dhcp-custom/dhcp-custom-upgrade.sh": [ "exec" ],
+				"/etc/dnsmasq.d/dhcp-custom.conf": [ "read" ]
+			}
+		},
+		"write": {
+			"uci": [ "dhcp_custom" ],
+			"file": {
+				"/etc/dnsmasq.d/dhcp-custom.conf": [ "write" ]
+			}
+		}
+	}
+}
